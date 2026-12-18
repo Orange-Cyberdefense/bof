@@ -1,6 +1,23 @@
 BOF 
 ===
 
+Project archived
+----------------
+
+This repository is **no longer maintained**. Over time, the project grew more
+complex than necessary for its most common use cases, and keeping it up to date
+would require more effort than I can commit to.
+
+I’m also working on a new tool, planned for next year, that aims to handle the
+main use cases in a simpler and more effective way (hopefully). In the meantime,
+this repository will remain available as-is for a while, but it will not receive
+further updates or support.
+
+Thanks to everyone who used the project, contributed, or shared feedback.
+
+Description
+-----------
+
 BOF (Boiboite Opener Framework) is a testing framework for field protocols
 implementations and devices. It is a Python 3.6+ library that provides means to
 send, receive, create, parse and manipulate frames from supported protocols.
